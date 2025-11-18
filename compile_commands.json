@@ -1,0 +1,12 @@
+[
+  {
+    "directory": "D:/work/chop8",
+    "command": "cl /I raylib/include /MD /nologo /c main.c",
+    "file": "D:/work/chop8/main.c"
+  },
+  {
+    "directory": "D:/work/chop8",
+    "command": "link main.obj /LIBPATH:raylib/lib raylib.lib opengl32.lib gdi32.lib winmm.lib kernel32.lib user32.lib shell32.lib /OUT:chip8.exe",
+    "file": "D:/work/chop8/main.c"
+  }
+]
